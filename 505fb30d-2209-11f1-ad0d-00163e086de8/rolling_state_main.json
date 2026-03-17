@@ -1,0 +1,127 @@
+{
+  "account_id": "031af80c-019f-11f1-acc4-00163e022aa6",
+  "days_count": 1411,
+  "tranches": [
+    {
+      "id": 0,
+      "cash": 53563.996029999995,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 53563.996029999995,
+      "guard_triggered_today": true
+    },
+    {
+      "id": 1,
+      "cash": 50729.24369000003,
+      "holdings": {
+        "SZSE.159819": 4800,
+        "SZSE.159995": 3800,
+        "SHSE.512980": 5300
+      },
+      "pos_records": {
+        "SZSE.159819": {
+          "entry_price": 1.0,
+          "high_price": 1.015,
+          "entry_dt": "2023-04-04T14:55:00",
+          "volatility": 0.02
+        },
+        "SZSE.159995": {
+          "entry_price": 1.219,
+          "high_price": 1.282,
+          "entry_dt": "2023-04-04T14:55:00",
+          "volatility": 0.02
+        },
+        "SHSE.512980": {
+          "entry_price": 0.871,
+          "high_price": 1.019,
+          "entry_dt": "2023-04-19T14:55:00",
+          "volatility": 0.02
+        }
+      },
+      "total_value": 64230.24369000003,
+      "guard_triggered_today": true
+    },
+    {
+      "id": 2,
+      "cash": 57854.06749000002,
+      "holdings": {
+        "SHSE.516510": 100
+      },
+      "pos_records": {
+        "SHSE.516510": {
+          "entry_price": 1.241,
+          "high_price": 1.268,
+          "entry_dt": "2023-04-06T14:55:00",
+          "volatility": 0.02
+        }
+      },
+      "total_value": 57965.66749000002,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 3,
+      "cash": 89261.79346999998,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 89261.79346999998,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 4,
+      "cash": 177679.64609000002,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 177679.64609000002,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 5,
+      "cash": 92592.0886999999,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 92592.0886999999,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 6,
+      "cash": 69899.17848000024,
+      "holdings": {
+        "SHSE.515880": 100
+      },
+      "pos_records": {
+        "SHSE.515880": {
+          "entry_price": 0.3863333,
+          "high_price": 0.391,
+          "entry_dt": "2023-04-12T14:55:00",
+          "volatility": 0.02
+        }
+      },
+      "total_value": 69932.94515000023,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 7,
+      "cash": 102396.44222000006,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 102396.44222000006,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 8,
+      "cash": 137285.33948,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 137285.33948,
+      "guard_triggered_today": false
+    },
+    {
+      "id": 9,
+      "cash": 157675.16769999985,
+      "holdings": {},
+      "pos_records": {},
+      "total_value": 157675.16769999985,
+      "guard_triggered_today": true
+    }
+  ]
+}
